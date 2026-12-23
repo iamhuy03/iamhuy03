@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Trần Đào Gia Huy - Computer Science Student">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="85%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="15%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect width="1200" height="300" rx="18" ry="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background -->
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <rect width="1200" height="300" fill="url(#glow1)"/>
+    <rect width="1200" height="300" fill="url(#glow2)"/>
+
+    <!-- Top subtle accent bar -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accentLine)"/>
+
+    <!-- Decorative right-side geometric code panel -->
+    <g transform="translate(830, 58)">
+      <rect width="305" height="184" rx="12" fill="#0b1120" fill-opacity="0.72" stroke="#334155" stroke-width="1.2"/>
+      <!-- Window dots -->
+      <circle cx="22" cy="22" r="5" fill="#f87171"/>
+      <circle cx="40" cy="22" r="5" fill="#fbbf24"/>
+      <circle cx="58" cy="22" r="5" fill="#34d399"/>
+      <line x1="0" y1="40" x2="305" y2="40" stroke="#1e293b" stroke-width="1"/>
+      <!-- Code snippet -->
+      <text x="20" y="68" font-family="'Segoe UI', Consolas, 'Courier New', monospace" font-size="13.5" fill="#94a3b8">
+        <tspan fill="#c084fc">const</tspan> <tspan fill="#e2e8f0">huy</tspan> <tspan fill="#38bdf8">=</tspan> <tspan fill="#94a3b8">{</tspan>
+      </text>
+      <text x="34" y="92" font-family="'Segoe UI', Consolas, 'Courier New', monospace" font-size="13.5" fill="#e2e8f0">
+        <tspan fill="#7dd3fc">role</tspan><tspan fill="#94a3b8">:</tspan> <tspan fill="#86efac">"CS Student @ UIT"</tspan><tspan fill="#94a3b8">,</tspan>
+      </text>
+      <text x="34" y="116" font-family="'Segoe UI', Consolas, 'Courier New', monospace" font-size="13.5" fill="#e2e8f0">
+        <tspan fill="#7dd3fc">stack</tspan><tspan fill="#94a3b8">:</tspan> <tspan fill="#fbbf24">["C++", "Python"]</tspan><tspan fill="#94a3b8">,</tspan>
+      </text>
+      <text x="34" y="140" font-family="'Segoe UI', Consolas, 'Courier New', monospace" font-size="13.5" fill="#e2e8f0">
+        <tspan fill="#7dd3fc">focus</tspan><tspan fill="#94a3b8">:</tspan> <tspan fill="#86efac">"CV &amp; Game Dev"</tspan><tspan fill="#94a3b8">,</tspan>
+      </text>
+      <text x="34" y="164" font-family="'Segoe UI', Consolas, 'Courier New', monospace" font-size="13.5" fill="#94a3b8">
+        <tspan fill="#94a3b8">};</tspan>
+      </text>
+    </g>
+
+    <!-- Main Left Content -->
+    <!-- Small pill tag -->
+    <g transform="translate(65, 62)">
+      <rect width="196" height="28" rx="14" fill="#1e293b" fill-opacity="0.85" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="16" cy="14" r="4" fill="#38bdf8"/>
+      <text x="29" y="18.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8" fill="#7dd3fc">UIT · VNU-HCM · CS</text>
+    </g>
+
+    <!-- Name -->
+    <text x="65" y="152" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="52" font-weight="800" fill="url(#nameGrad)" letter-spacing="-0.5">Trần Đào Gia Huy</text>
+
+    <!-- Accent underline -->
+    <rect x="65" y="170" width="96" height="4" rx="2" fill="url(#accentLine)"/>
+
+    <!-- Subtitle -->
+    <text x="65" y="210" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="500" fill="#cbd5e1">Computer Science Student  ·  Aspiring Developer</text>
+
+    <!-- Location line -->
+    <text x="65" y="242" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="400" fill="#94a3b8">📍 Ho Chi Minh City, Vietnam   ·   @iamhuy03</text>
+
+    <!-- Subtle inner border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="17.5" ry="17.5" fill="none" stroke="#334155" stroke-opacity="0.55" stroke-width="1.5"/>
+  </g>
+</svg>
